@@ -22,8 +22,8 @@ Topic ideas: bones in space; no spacesuit; the bends on a spacewalk; moon dust i
 5. Write music.py: same mood, but a different key, tempo and bass line each time, with foley timed to the picture.
 6. Render frames as contact sheets and look at them at full size. Fix cut-off text, overlapping labels, empty frames, popping objects and strobing. Render contact sheets again until clean.
 7. ./build.sh episodes/NNN_name, then check out.mp4: 1080x1920, 30 s or less, audio present and under 128 kbps, under 100 MB.
-8. Upload to Buffer and save as a DRAFT (see the scheduled task). Commit source files, never the mp4.
-If an episode is not as good as 001, do not submit it. Say so instead.
+8. Upload to Buffer and schedule it as the scheduled task says. Nobody reviews it first, so only schedule it if every check above passed; otherwise save it as a draft and say why. Commit source files, never the mp4.
+If an episode is not as good as 001, save it as a draft, do not schedule it, and say so.
 
 ## Caption style
 One or two short funny lines plus 4 to 5 hashtags, always including #space #8bit #pixelart.
